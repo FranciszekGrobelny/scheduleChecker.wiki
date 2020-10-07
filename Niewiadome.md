@@ -1,2 +1,3 @@
 ### Informacje, których musiałem poszukać:
-1.jak wysłać listę z widoku do kontrolera
+*jak robić repozytoria z użyciem JPA
+*jak wysłać listę z widoku do kontrolera

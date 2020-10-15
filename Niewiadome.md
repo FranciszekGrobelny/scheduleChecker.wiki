@@ -3,4 +3,4 @@
 * jak wysłać listę z widoku do kontrolera
 * konwersja napisu z formularza na obiekt 
 
-nwm dlaczego mimo ustawienia w pliku persistance ścieżki do widoków dostałem po pewnym czasie błąd ?500? i musiałem dodać ViewResolver'a.
+nwm dlaczego mimo ustawienia w pliku persistance ścieżki do widoków dostałem po pewnym czasie wyjątek i musiałem dodać ViewResolver'a.  javax.servlet.ServletException: Could not resolve view with name '/index.jsp' in servlet with name 'dispatcherServlet'
